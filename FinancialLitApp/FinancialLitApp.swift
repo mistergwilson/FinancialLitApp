@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct FinancialLitAppApp: App {
+struct FinancialLitApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: UnitViewModel())
         }
     }
 }
